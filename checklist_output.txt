@@ -1,0 +1,7 @@
+Variables - Yes
+Expressions - No
+Conditionals - No
+Loops - Yes
+Functions - No
+Classes - No
+Structures and Unions - No
